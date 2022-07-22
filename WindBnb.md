@@ -1,7 +1,7 @@
 Welcome to the WindBnb wiki!
 
 # Database Schema
-![diagram finalized](https://user-images.githubusercontent.com/98999277/180518189-547c34fa-19ce-4ae0-96c7-3510157bbf87.JPG)
+![dbDiagram](https://user-images.githubusercontent.com/98999277/180518532-0d83ecb7-e894-4a8d-8465-788ba39adc1e.png)
 
 # Redux State Shape
 ```js
